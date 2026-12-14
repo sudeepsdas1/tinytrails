@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Tiny Trails</string>
+    <string name="title_activity_main">Tiny Trails</string>
+    <string name="package_name">com.tinytrails.kids</string>
+    <string name="custom_url_scheme">com.tinytrails.kids</string>
+</resources>

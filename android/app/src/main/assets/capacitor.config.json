@@ -1,0 +1,15 @@
+{
+	"appId": "com.tinytrails.kids",
+	"appName": "Tiny Trails",
+	"webDir": "www",
+	"android": {
+		"backgroundColor": "#FFF8E7",
+		"allowMixedContent": false
+	},
+	"plugins": {
+		"LocalNotifications": {
+			"smallIcon": "ic_stat_notify",
+			"iconColor": "#FFC93C"
+		}
+	}
+}
